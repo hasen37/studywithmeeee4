@@ -1,0 +1,271 @@
+/* تعيين الخطوط والألوان */
+:root {
+    --primary-color: #F8B400; /* اللون الأصفر الأصلي للقناة */
+    --accent-color: #B030B0; /* لون بنفسجي/وردي عصري (مستوحى من Respect) */
+    --dark-bg-deep: #12082A; /* أعمق لون للخلفية */
+    --dark-bg-mid: #1A1A30; /* لون بطاقة القسم */
+    --dark-bg-light: #2B2B4A; /* لون بطاقة المحتوى */
+    --text-light: #E0E0E0;
+    --text-accent: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--dark-bg-deep);
+    color: var(--text-light);
+    line-height: 1.7;
+    text-align: right;
+    direction: rtl;
+    min-height: 100vh;
+}
+
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+/* --- البنر الرئيسي والـ Header --- */
+.main-banner {
+    background-color: var(--dark-bg-mid);
+    background-image: linear-gradient(135deg, var(--dark-bg-mid) 0%, #3a1c71 100%);
+    padding: 40px 0 60px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+.logo-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.channel-logo {
+    width: 70px;
+    height: 70px;
+    margin-left: 15px;
+    border-radius: 10px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--text-accent);
+}
+
+.intro-text h2 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.intro-text p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 35px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: var(--dark-bg-deep);
+    box-shadow: 0 6px 15px rgba(248, 180, 0, 0.4);
+}
+
+.primary-btn:hover {
+    background-color: #FFC947;
+    transform: translateY(-3px);
+}
+
+/* --- أقسام المحتوى --- */
+.section-block {
+    padding: 40px 0;
+    margin-top: 30px;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--accent-color);
+    text-align: center;
+    padding-bottom: 10px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--primary-color);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* --- قسم الروابط --- */
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.link-item {
+    background-color: var(--dark-bg-light);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, border 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.link-item:hover {
+    transform: translateY(-5px);
+    border: 1px solid var(--accent-color);
+}
+
+.link-item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid var(--primary-color);
+}
+
+.link-circle {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--text-accent);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.bot-card .icon-placeholder {
+    /* تنسيق خاص لبوت التواصل */
+    display: block;
+    font-size: 40px;
+    line-height: 80px;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    color: var(--dark-bg-deep);
+}
+
+/* --- قسم القوانين --- */
+.rules-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.rule-item {
+    background-color: var(--dark-bg-light);
+    padding: 20px;
+    border-radius: 10px;
+    border-right: 5px solid var(--primary-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.rule-item h4 {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+    padding-bottom: 5px;
+}
+
+/* --- قسم المشرفين الجديد مع الصور --- */
+.supervisor-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px; /* زيادة التباعد لإتاحة مساحة للصور */
+    justify-content: center;
+    padding: 30px 10px;
+    background-color: var(--dark-bg-mid);
+    border-radius: 15px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.supervisor-item {
+    display: flex;
+    flex-direction: column; /* ترتيب الاسم والصورة عموديًا */
+    align-items: center;
+    text-align: center;
+    width: 90px; /* تحديد عرض العنصر */
+    transition: transform 0.3s ease;
+}
+
+.supervisor-item:hover {
+    transform: translateY(-5px);
+}
+
+.supervisor-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; /* شكل دائري */
+    object-fit: cover;
+    margin-bottom: 8px;
+    border: 3px solid var(--accent-color);
+    box-shadow: 0 0 10px rgba(176, 48, 176, 0.5); /* إضاءة بنفسجية */
+}
+
+.supervisor-item span {
+    background-color: transparent;
+    color: var(--text-accent);
+    padding: 5px 0;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #0A041A;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .content-wrapper {
+        padding: 0 15px;
+    }
+    header h1 {
+        font-size: 1.8rem;
+    }
+    .main-banner {
+        padding: 30px 0 40px;
+    }
+    .section-title {
+        font-size: 1.7rem;
+    }
+    .rules-list, .links-grid {
+        grid-template-columns: 1fr;
+    }
+    .supervisor-list {
+        gap: 15px;
+    }
+}
